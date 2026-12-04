@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "LinkForge - URL Shortener",
+  "version": "1.0.0",
+  "description": "Shorten URLs instantly using LinkForge.",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://linkforge-kv24.onrender.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkForge"
+  }
+}

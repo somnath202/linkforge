@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LinkForge</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>LinkForge</h2>
+        <p>Shorten your current URL instantly.</p>
+
+        <input type="text" id="originalUrl" readonly>
+
+        <button id="shortenBtn">Shorten URL</button>
+
+        <div id="result" hidden>
+            <input type="text" id="shortUrl" readonly>
+            <button id="copyBtn">Copy</button>
+        </div>
+
+        <p id="status"></p>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
